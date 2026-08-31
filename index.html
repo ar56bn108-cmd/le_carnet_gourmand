@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Le Carnet Gourmand - Avis des lecteurs</title>
+
+    <link rel="stylesheet" href="./assets/css/colors.css" />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="header__container">
+        <h1 class="header__title">Le Carnet Gourmand</h1>
+        <p class="header__subtitle">Avis des lecteurs</p>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="recipe" aria-labelledby="recipe-title">
+        <h2 class="recipe__title" id="recipe-title">
+          Pâtes crémeuses au citron
+        </h2>
+
+        <p class="recipe__hint">
+          Laissez votre avis sur cette recette grâce au formulaire ci-contre.
+        </p>
+
+        <article class="recipe__content">
+          <div class="recipe__block">
+            <h3 class="recipe__subtitle">Ingrédients</h3>
+
+            <ul class="recipe__list">
+              <li class="recipe__item">Pâtes</li>
+              <li class="recipe__item">Crème</li>
+              <li class="recipe__item">Citron</li>
+              <li class="recipe__item">Parmesan</li>
+            </ul>
+          </div>
+
+          <div class="recipe__block">
+            <h3 class="recipe__subtitle">Préparation</h3>
+
+            <ol class="recipe__list">
+              <li class="recipe__item">Cuire les pâtes.</li>
+              <li class="recipe__item">Mélanger la crème et le citron.</li>
+              <li class="recipe__item">Ajouter le parmesan.</li>
+            </ol>
+          </div>
+        </article>
+      </section>
+
+      <aside class="comments" aria-labelledby="comments-title">
+        <div class="comments__form">
+          <h2 class="comments__title" id="comments-title">
+            Laisser un commentaire
+          </h2>
+
+          <form>
+            <label class="form__label" for="name"> Votre nom </label>
+
+            <input
+              class="form__input"
+              id="name"
+              name="name"
+              type="text"
+              placeholder="Ex : Léa"
+              minlength="2"
+              required
+            />
+
+            <p class="form__hint">Minimum 2 caractères</p>
+
+            <label class="form__label" for="comment"> Votre commentaire </label>
+
+            <textarea
+              class="form__textarea"
+              id="comment"
+              name="comment"
+              placeholder="Votre avis sur la recette..."
+              minlength="10"
+              required
+            ></textarea>
+
+            <p class="form__hint">Minimum 10 caractères</p>
+
+            <button class="form__button" type="submit">Publier</button>
+
+            <p class="form__error hidden" role="alert">
+              Le nom doit contenir au moins 2 caractères et le commentaire au
+              moins 10 caractères.
+            </p>
+          </form>
+        </div>
+
+        <div class="comments__list">
+          <h2 class="comments__title">Commentaires</h2>
+        </div>
+      </aside>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__container">
+        <p class="footer__text">Devoir JavaScript — Frontend</p>
+      </div>
+    </footer>
+
+    <script src="./assets/js/script.js"></script>
+  </body>
+</html>
